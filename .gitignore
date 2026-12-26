@@ -1,0 +1,17 @@
+# Development files that stay on this machine
+plans/
+mockups/
+artifacts/
+.claude/
+CLAUDE.md
+.claudeignore
+.vscode/
+docs/ideas.md
+WORKSPACE
+rules/
+*.txt
+*.lock
+# third-party module kept as reference, no license to redistribute it
+research/
+
+node_modules/

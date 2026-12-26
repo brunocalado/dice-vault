@@ -1,0 +1,29 @@
+{
+  "id": "dice-vault",
+  "title": "Dice Vault",
+  "description": "A growing collection of 3D dice models for Dice So Nice, for any game system. The first set is Tech, with an animated, glowing d2, d4, d6, d8, d10, d12, d20, d100 and coin.",
+  "version": "0.0.1",
+  "authors": [
+    {
+      "name": "Mestre Digital",
+      "url": "https://www.youtube.com/@mestredigital"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14.371",
+    "verified": "14.371"
+  },
+  "relationships": {
+    "requires": [
+      {
+        "id": "dice-so-nice",
+        "type": "module",
+        "compatibility": {
+          "minimum": "6.4.6",
+          "verified": "6.4.6"
+        }
+      }
+    ]
+  },
+  "esmodules": ["scripts/main.js"]
+}
