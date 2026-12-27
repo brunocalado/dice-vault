@@ -14,6 +14,8 @@ There is one set so far, and more will come.
 
 Tech is a science fiction set with a metal frame, purple glass and numbers that glow and pulse. It has a d2, d4, d6, d8, d10, d12, d20, d100 and a coin. The coin shows a combat helmet for heads and a starfighter for tails. To flip it, type `/roll 1dc` in the chat. The d2 has the same shape as the coin, with the numbers 1 and 2.
 
+The 3D models were made with [Blender](https://www.blender.org/), which is free and open source. If you like them, you can support Blender through its official [Development Fund](https://fund.blender.org/).
+
 ![A roll of Tech dice over a Foundry scene, with the result in the chat](docs/roll.webp)
 
 ## Choosing the dice for the table
